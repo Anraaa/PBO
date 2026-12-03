@@ -9,24 +9,30 @@ Repositori ini berisi rangkuman konsep, contoh kode, slide, dan catatan praktiku
 | Pertemuan | Topik | Berkas |
 |---|---|---|
 | 8-9 | Pewarisan (inheritance) | [Modul lengkap](Pertemuan%208%20-%209/01-Pewarisan.md) · [Catatan istilah](Pertemuan%208%20-%209/Istilah-Pewarisan.md) · [Slide](Pertemuan%208%20-%209/Week%208-9%20-%20Inheritance%20%28Basic%20%20Detail%20%29.pptx) |
+| 10 | Polymorphism (polimorfisme) | [Penjelasan sederhana](Pertemuan%2010/README.md) · [Slide](Pertemuan%2010/Week%2010%20-%20%20Polymorphism.pptx) |
 
 Materi per pertemuan ditambahkan bertahap.
 
 ## Isi berkas
 
-- **`01-Pewarisan.md`** - modul utama: penjelasan bahasa awam, tiga langkah ngoding (`extends`, `super`, `@Override`), perbandingan override vs overload, access modifier, dan komposisi sebagai pembanding pewarisan.
-- **`Istilah-Pewarisan.md`** - catatan cepat istilah penting dengan analogi, plus tes diri singkat.
-- **`Week 8-9 - Inheritance (Basic  Detail ).pptx`** - slide presentasi sesi pewarisan.
+- **`Pertemuan 8 - 9/01-Pewarisan.md`** - modul utama pewarisan: penjelasan bahasa awam, tiga langkah ngoding (`extends`, `super`, `@Override`), perbandingan override vs overload, access modifier, dan komposisi sebagai pembanding pewarisan.
+- **`Pertemuan 8 - 9/Istilah-Pewarisan.md`** - catatan cepat istilah penting dengan analogi, plus tes diri singkat.
+- **`Pertemuan 8 - 9/Week 8-9 - Inheritance (Basic  Detail ).pptx`** - slide presentasi sesi pewarisan.
+- **`Pertemuan 10/README.md`** - penjelasan sederhana polymorphism: analogi, contoh kode `Animal`/`Cat`/`Tiger`, *dynamic binding*, perbedaan dengan inheritance, kelebihan & kekurangan, serta checklist tugas demo.
+- **`Pertemuan 10/Week 10 -  Polymorphism.pptx`** - slide presentasi sesi polymorphism.
 
 ## Struktur
 
 ```
 PBO/
 ├── README.md
-└── Pertemuan 8 - 9/
-    ├── 01-Pewarisan.md
-    ├── Istilah-Pewarisan.md
-    └── Week 8-9 - Inheritance (Basic  Detail ).pptx
+├── Pertemuan 8 - 9/
+│   ├── 01-Pewarisan.md
+│   ├── Istilah-Pewarisan.md
+│   └── Week 8-9 - Inheritance (Basic  Detail ).pptx
+└── Pertemuan 10/
+    ├── README.md
+    └── Week 10 -  Polymorphism.pptx
 ```
 
 ## Menjalankan contoh
@@ -47,7 +53,6 @@ java -cp out NamaFile
 
 ## Rencana materi berikutnya
 
-- Polymorphism
 - Abstract class dan interface
 - Exception handling
 
